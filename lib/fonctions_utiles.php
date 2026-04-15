@@ -29,6 +29,12 @@ function authentifier($courriel, $mdp){
     }
 }
 
+function connexionRequise(){
+    if(!binConnecte()){
+        header("location: ../connexion.php");
+    }
+}
+
     
 
 ?>

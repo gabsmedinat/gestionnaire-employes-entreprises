@@ -3,6 +3,7 @@
     require_once "../includes/init.php";
     require_once "../views/_en_tete.php";
 
+    connexionRequise();    
     $id = $_GET["id"];
 
     $listeEntreprises = obtenirDonnees("entreprise_entreprise");

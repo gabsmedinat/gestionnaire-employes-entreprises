@@ -3,6 +3,7 @@
     require_once "../includes/init.php";
     require_once "../views/_en_tete.php";
 
+    connexionRequise();    
     if($_SERVER["REQUEST_METHOD"]==="POST"){
         /* Nettoyage des données saisies par l'utilisateur */
         $typeTelephone = filter_input(INPUT_POST, "typeTelephone", FILTER_SANITIZE_SPECIAL_CHARS);

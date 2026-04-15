@@ -3,6 +3,7 @@
     require_once "../includes/init.php";
     require_once "../views/_en_tete.php";
 
+    connexionRequise();    
     $listeTypeTelephone = obtenirDonnees("employee_phonenumbertype");
     $id = $_GET["id"];
     $donneesEntreprise = obtenirDonneesObjet("employee_phonenumbertype", "PhoneNumberTypeID", $id);     

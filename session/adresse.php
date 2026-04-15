@@ -3,7 +3,10 @@
     require_once "../includes/init.php";
     require_once "../views/_en_tete.php";
 
+    connexionRequise();
     $listeAdresses = obtenirDonnees("entreprise_address");
+
+    
 ?>
 
 
